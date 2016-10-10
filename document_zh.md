@@ -16,4 +16,6 @@ Welcome to the proton wiki!
 ## 格式2（配置参数格式）
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title2.png)  
 列数量固定为5，分别是字段名，字段值，字段类型，导出标记，描述信息，表头仅一行，其余为数据部分。  
-此种格式一般用来配置一些全局参数或者多语言文本信息等
+此种格式一般用来配置一些全局参数或者多语言文本信息等  
+## 字段类型格式
+
