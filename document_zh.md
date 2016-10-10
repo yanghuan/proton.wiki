@@ -4,7 +4,7 @@ Welcome to the proton wiki!
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/sheet.png)  
 标识符需满足C语言的命名规则，后面提及的标识符均按此要求。  
 ### 2.表头格式
-## 格式1(常用格式，每一行可认为是一个对象)
+#### 格式1(常用格式，每一行可认为是一个对象)
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title1.png)  
 前4行为表头，描述了导出的格式与信息，下面逐行解释。  
 - 第一行是描述信息
@@ -13,11 +13,12 @@ Welcome to the proton wiki!
 - 第四行是导出标记，配合命令行参数“-s”使用,可控制此列是否被导出  
 - 从第5行开始，是数据部分
 
-## 格式2（配置参数格式）
+#### 格式2（配置参数格式）
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title2.png)  
 列数量固定为5，分别是字段名，字段值，字段类型，导出标记，描述信息，表头仅一行，其余为数据部分。  
 此种格式一般用来配置一些全局参数或者多语言文本信息等  
-## 字段类型格式
+
+## 3.字段类型
 包含基本类型（int,string,double,bool）、数组以及结构体，参考C语言语法设计，简洁易懂，下面逐个介绍
 - int  整形
 - string  字符串类型
