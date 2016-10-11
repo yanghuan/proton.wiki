@@ -1,4 +1,4 @@
-使用“-c”参数可生成内含Excel格式信息的文件，内容是json格式。  
+使用“-c”参数可生成内含Excel格式信息的文件。  
 例如使用
 ```json
  python proton.py -p "sample.xlsx sample2.xlsx" -f out -e json -c Schema.json -t Conf
