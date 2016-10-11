@@ -122,4 +122,4 @@
 
 - schema 格式信息，json对象，每个字段对应Excel中一个字段的导出信息。字段名同Excel中的字段名，字段值是一个数组，数组第一项，是类型描述，第二项是字段文本描述信息，一般用来生成注释
 
-读取并分析此json文件，便可以完成代码生成工具的开发，具体编码可参照[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)。
+读取并分析此json文件，便可以完成代码生成工具的开发，具体编码可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)。
