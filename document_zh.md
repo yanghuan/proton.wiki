@@ -35,4 +35,5 @@ Welcome to the proton wiki!
 ## 5.外键关联检查
 经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
-只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])
+只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
+*此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
