@@ -113,4 +113,7 @@
  }
 ]
 ```  
-内容是个数组，数组的每一项描述了一个sheet页的结构信息，
+内容是个数组，数组的每一项描述了一个Sheet页的结构信息，是一个json对象拥有4个字段，下面具体描述。  
+- item  当表头格式为[格式1](https://github.com/sy-yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F1%E5%B8%B8%E7%94%A8%E6%A0%BC%E5%BC%8F%E6%AF%8F%E4%B8%80%E8%A1%8C%E5%8F%AF%E8%AE%A4%E4%B8%BA%E6%98%AF%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1)时,为Sheet页导出标识。当表头格式为[格式2](https://github.com/sy-yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)时，为null
+- root 当表头格式为格式1时，为Sheet页导出标识 + ‘s’ + 参数“-t”追加的后缀信息。当表头格式为格式2时，为Sheet页导出标识 + 参数“-t”追加的后缀信息。生成的配置文件名也是此字符串。  
+- exportfile 导出的配置文件路径
