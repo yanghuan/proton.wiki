@@ -37,3 +37,5 @@ Welcome to the proton wiki!
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
 只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
 *此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
+
+## *Please Enjoy*
