@@ -13,7 +13,7 @@ The first 4 behavior headers, which describe the format and information of the e
 - Starting at line 5, is the data section
 
 #### Format 2 (configuration parameter format)
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title2.png)  
+![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/title2.png)  
 Column number is fixed to 5, respectively, the field name, field value, field type, export tags, description information, header only one row, the rest for the data part.
 This format is generally used to configure some global parameters or multi-language text information
 
