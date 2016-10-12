@@ -33,7 +33,7 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 
 ## 5.Foreign key association check
 Often two tables exist between the association, for example, there is a table in the field "IdOfB", the value of this field from the B table, the primary key "Id"
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
+![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/check.png)  
 Only fields of type int or string are allowed to have foreign key association syntax, which is roughly expressed as "int | string ([sheet]. [Field])"  
 *This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
 
