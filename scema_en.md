@@ -1,10 +1,9 @@
-使用“-c”参数可生成内含Excel格式信息的文件。  
+Use the "-c" parameter to generate a file that contains Excel format information.
 例如使用
-```json
+```cmd
  python proton.py -p "sample.xlsx sample2.xlsx" -f out -e json -c Schema.json -t Conf
 ```
-导出https://github.com/sy-yanghuan/proton/tree/master/raw/zh 里面的sample.xlsx和sample2.xlsx，会得到Schema.json文件，内容如下
-
+Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xlsx and sample2.xlsx, will be Schema.json file, as follows
 ```json
 [
  {
