@@ -2,9 +2,9 @@
 ### 1.Make the Sheet page available for export
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/sheet.png)  
 Identifiers need to meet the C language naming rules, the following mentioned identifier are required.
-### 2.表头格式
-#### 格式1(常用格式，每一行可认为是一个对象)
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title1.png)  
+### 2.Table Header Rules
+#### Format 1 (common format, each row can be considered an object)
+![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/title1.png)  
 前4行为表头，描述了导出的格式与信息，下面逐行解释。  
 - 第一行是描述信息
 - 第二行是字段的类型信息，有基本类型（int,string,double,bool）、数组以及结构体，[后面会详细描述](https://github.com/sy-yanghuan/proton/wiki/document_zh#3%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
