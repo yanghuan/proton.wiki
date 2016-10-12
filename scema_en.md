@@ -112,13 +112,13 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
  }
 ]
 ```  
-内容是个数组，数组的每一项描述了一个Sheet页的结构信息，其是一个json对象拥有4个字段，下面具体描述。  
-- item  当表头格式为[格式1](https://github.com/sy-yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F1%E5%B8%B8%E7%94%A8%E6%A0%BC%E5%BC%8F%E6%AF%8F%E4%B8%80%E8%A1%8C%E5%8F%AF%E8%AE%A4%E4%B8%BA%E6%98%AF%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1)时,为Sheet页导出标识。当表头格式为[格式2](https://github.com/sy-yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)时，为null
+The content is an array, each of which describes the structure of a Sheet of information, which is a json object has four fields, the following specific description.
+- item  ,When the header format is [Format 1](https://github.com/sy-yanghuan/proton/wiki/document_en#format-1-common-format-each-row-can-be-considered-an-object),Export the identity for the Sheet page.When the header format is [Format 2](https://github.com/sy-yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format)，is "null"
 
-- root 当表头格式为格式1时，为Sheet页导出标识 + ‘s’ + 参数“-t”追加的后缀信息。当表头格式为格式2时，不含中间的字符's'。此字符串也会是生成的配置文件名
+- root ,When the header format is Format 1, the suffix information appended to the sheet is derived with the label + 's' + the parameter "-t". When the header format is Format 2, the middle character 's' is not included. This string will also be the name of the generated configuration file
 
-- exportfile 导出的配置文件路径
+- exportfile ,The path of the exported configuration file
 
-- schema 格式信息，json对象，每个字段对应Excel中一个字段的导出信息。字段名同Excel中的字段名，字段值是一个数组，数组第一项，是类型描述，第二项是字段文本描述信息，一般用来生成注释
+- schema ,Format information, json object, each field corresponds to Excel in a field of the export information. Field name with the field name in Excel, the field value is an array, the first item of the array is the type description, the second item is the field text description information, generally used to generate comments
 
-读取并分析此json文件，便可以完成代码生成工具的开发，具体编码可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)。
+Read and analyze this json file, you can complete the code generation tool development, specific coding can refer to [CSharpGeneratorForProton] (https://github.com/sy-yanghuan/CSharpGeneratorForProton).
