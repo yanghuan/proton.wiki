@@ -39,7 +39,7 @@ Identifiers need to meet the C language naming rules, the following mentioned id
 
 交流讨论
 -------
-- [常见问题](https://github.com/sy-yanghuan/proton/wiki/FAQ_en)
+- [FAQ](https://github.com/sy-yanghuan/proton/wiki/FAQ_en)
 - [Issues](https://github.com/sy-yanghuan/proton/issues)
 - 邮箱：sy.yanghuan@gmail.com
 
