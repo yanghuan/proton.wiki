@@ -1,7 +1,7 @@
-## 详细导出规则说明
-### 1.标记Sheet页为可导出
+## Detailed export rule description
+### 1.Make the Sheet page available for export
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/sheet.png)  
-标识符需满足C语言的命名规则，后面提及的标识符均按此要求。  
+Identifiers need to meet the C language naming rules, the following mentioned identifier are required.
 ### 2.表头格式
 #### 格式1(常用格式，每一行可认为是一个对象)
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title1.png)  
