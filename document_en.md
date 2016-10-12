@@ -32,10 +32,10 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 - Paragraph comment, starting from a row, three consecutive lines are blank line, the subsequent line skip, are not derived
 
 ## 5.Foreign key association check
-经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
+Often two tables exist between the association, for example, there is a table in the field "IdOfB", the value of this field from the B table, the primary key "Id"
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
-只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
-*此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
+Only fields of type int or string are allowed to have foreign key association syntax, which is roughly expressed as "int | string ([sheet]. [Field])"  
+*This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
 
 Communication
 -------
