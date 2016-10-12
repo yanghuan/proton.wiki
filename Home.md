@@ -1,5 +1,7 @@
 ## 使用说明
-https://github.com/sy-yanghuan/proton/wiki/document_zh
+English https://github.com/sy-yanghuan/proton/wiki/document_en
+Chinese https://github.com/sy-yanghuan/proton/wiki/document_zh
 
 ## FAQ
-https://github.com/sy-yanghuan/proton/wiki/FAQ_zh
+English https://github.com/sy-yanghuan/proton/wiki/FAQ_en
+Chinese https://github.com/sy-yanghuan/proton/wiki/FAQ_zh
