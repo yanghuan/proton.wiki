@@ -8,14 +8,14 @@ Identifiers need to meet the C language naming rules, the following mentioned id
 The first 4 behavior headers, which describe the format and information of the export, are explained below. 
 - The first line is descriptive information
 - The second line is the type of the field information, there are basic types (int, string, double, bool), an array and the structure, [will be described in detail later]().
-- 第三行是字段名，需满足标识符定义
-- 第四行是导出标记，配合命令行参数“-s”使用,可控制此列是否被导出  
-- 从第5行开始，是数据部分
+- The third line is the field name, need to meet the definition of the identifier
+- The fourth line is the export tag, with the command line parameter "-s" to use, can control this column is exported 
+- Starting at line 5, is the data section
 
-#### 格式2（配置参数格式）
+#### Format 2 (configuration parameter format)
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title2.png)  
-列数量固定为5，分别是字段名，字段值，字段类型，导出标记，描述信息，表头仅一行，其余为数据部分。  
-此种格式一般用来配置一些全局参数或者多语言文本信息等  
+Column number is fixed to 5, respectively, the field name, field value, field type, export tags, description information, header only one row, the rest for the data part.
+This format is generally used to configure some global parameters or multi-language text information
 
 ## 3.字段类型
 包含基本类型（int,string,double,bool）、数组以及结构体，参考C语言语法设计，简洁易懂，下面逐个介绍
