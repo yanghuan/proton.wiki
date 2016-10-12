@@ -7,35 +7,33 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
 ```json
 [
  {
-  "item": "Hero", 
-  "exportfile": "out\\HerosConf.xml", 
   "root": "HerosConf", 
   "schema": {
    "Id": [
     "int", 
-    "索引"
+    "unique id of hero"
    ], 
    "Name": [
     "string", 
-    "名称"
+    "the name of hero"
    ], 
    "MountId": [
     "int", 
-    "坐骑"
+    "Mount"
    ], 
    "Sex": [
     "bool", 
-    "性别"
+    "the sex of hero"
    ], 
    "Height": [
     "double", 
-    "身高"
+    "the height of hero"
    ], 
    "Weapons": [
     [
      "int"
     ], 
-    "武器"
+    "The weapon used"
    ], 
    "Property": [
     {
@@ -46,7 +44,7 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
       "int"
      ]
     }, 
-    "主要属性"
+    "The main attributes"
    ], 
    "Bags": [
     [
@@ -59,22 +57,22 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
       ]
      }
     ], 
-    "背包"
+    "Backpack items"
    ]
-  }
+  }, 
+  "item": "Hero", 
+  "exportfile": "out\\HerosConf.json"
  }, 
  {
-  "item": null, 
-  "exportfile": "out\\GlobalConf.xml", 
   "root": "GlobalConf", 
   "schema": {
    "NameLimit": [
     "int", 
-    "名字字数限制"
+    "Name Word Limit"
    ], 
    "HitCorrection": [
     "double", 
-    "命中修正系数"
+    "Hit correction factor"
    ], 
    "LevelRange": [
     {
@@ -85,30 +83,32 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
       "int"
      ]
     }, 
-    "等级区间"
+    "Level range"
    ], 
    "InitItems": [
     [
      "int"
     ], 
-    "初始任务获得道具"
+    "Initial acquisition of props"
    ]
-  }
+  }, 
+  "item": null, 
+  "exportfile": "out\\GlobalConf.json"
  }, 
  {
-  "item": "Mount", 
-  "exportfile": "out\\MountsConf.xml", 
   "root": "MountsConf", 
   "schema": {
    "Id": [
     "int", 
-    "索引"
+    "unique id "
    ], 
    "Name": [
     "string", 
-    "名称"
+    "the name"
    ]
-  }
+  }, 
+  "item": "Mount", 
+  "exportfile": "out\\MountsConf.json"
  }
 ]
 ```  
