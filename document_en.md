@@ -26,21 +26,21 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 - []  ,An array type that can be nested with primitive types and structures. For example, the type is "int []", the value can be "[1,2,3,4,5]", the end of the "[]" may not fill in the simplified way "1,2,3,4,5"
 - {}  ,The structure type, which can be nested with an array. Such as "{string Name: int Age}", the value can be "{Zhang :23}", the end of the "{}" may not fill out,
 
-## 4.注释(使部分数据不导出)
-- 行注释，此行第一列的单元格为空或者第一个字符为“#”，表明注释掉此行，此行数据不导出
-- 列注释，此列的描述信息，字段名，字段类型中有一个不填写，此列不完整，此列不会导出
-- 段落注释，从某一行开始，连续3行均为空白行，后续行跳过，均不会导出
+## 4.Comment (so that some data is not exported)
+- Line comment, the first row of the cell is empty or the first character is "#", that comment out this line, this line of data is not exported
+- Column description, the description of this column, field names, field types are not filled out, this column is not complete, this column will not export
+- Paragraph comment, starting from a row, three consecutive lines are blank line, the subsequent line skip, are not derived
 
-## 5.外键关联检查
+## 5.Foreign key association check
 经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
 ![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
 只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
 *此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
 
-交流讨论
+Communication
 -------
 - [FAQ](https://github.com/sy-yanghuan/proton/wiki/FAQ_en)
 - [Issues](https://github.com/sy-yanghuan/proton/issues)
-- 邮箱：sy.yanghuan@gmail.com
+- Email：sy.yanghuan@gmail.com
 
 ## *Please Enjoy*
