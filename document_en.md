@@ -17,14 +17,14 @@ The first 4 behavior headers, which describe the format and information of the e
 Column number is fixed to 5, respectively, the field name, field value, field type, export tags, description information, header only one row, the rest for the data part.
 This format is generally used to configure some global parameters or multi-language text information
 
-## 3.字段类型
-包含基本类型（int,string,double,bool）、数组以及结构体，参考C语言语法设计，简洁易懂，下面逐个介绍
-- int  整形
-- string  字符串类型
-- double  小数类型
-- bool  布尔类型，填写数值的话，0为假,其余为真,填写字符串的话，false、no、off为假，true，yes，on为真（大小写不敏感）
-- []  数组类型，可与基本类型以及结构体嵌套。例如类型为“int[]”, 值可为“[1,2,3,4,5]”,首尾的“[]”可不填写，简易写法为“1,2,3,4,5”
-- {}  结构体类型，可与数组嵌套。例如“{string Name:int Age}”,值可为“{张三:23}”，首尾的“{}”可不填写,简易写法为“张三:23”  
+## 3.The field type
+Contains the basic types (int, string, double, bool), arrays and structures, with reference to the C language syntax design, simple and easy to understand, the following one by one
+- int  ,Integer
+- string  ,The string type
+- double  ,Decimal
+- bool  ,Fill in the value, 0 is false, the rest is true, fill in the string, then, false, no, off is false, true, yes, on is true (case insensitive)
+- []  ,An array type that can be nested with primitive types and structures. For example, the type is "int []", the value can be "[1,2,3,4,5]", the end of the "[]" may not fill in the simplified way "1,2,3,4,5"
+- {}  ,The structure type, which can be nested with an array. Such as "{string Name: int Age}", the value can be "{Zhang :23}", the end of the "{}" may not fill out,
 
 ## 4.注释(使部分数据不导出)
 - 行注释，此行第一列的单元格为空或者第一个字符为“#”，表明注释掉此行，此行数据不导出
