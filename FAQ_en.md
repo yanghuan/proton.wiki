@@ -1,8 +1,8 @@
-##1.使用python无法运行此程序
-只支持python3，还需要安装xlrd库用以支持读取excel。
-##2.导出是否迅速
-在实际使用中，有50多个excel,每个excel一个或者多个需要导出的sheet页，导出2次，一次客户端，一次服务器，后调用自动读取代码生成工具（[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)） 共耗时5-8秒。得益于xlrd良好的性能，导出速度不在是问题。
-##3.Excel中格式有错误，如何解决
-错误会有良好的错误输出信息，并包含对应的说明，以及行号，列号，可快速定位出错的位置。
-##4.没有需要的自动读取代码生成工具
-我主要使用C#开发，所以只实现了C#版的工具，其他语言使用者，可自行实现，欢迎提供实现的代码链接，以供需要的同学使用。使用“-c”参数可生成内含excel格式信息的json文件，各个语言可据此实现自动生成读取代码的工具，[具体格式说明](https://github.com/sy-yanghuan/proton/wiki/scema_zh)。
+##1.Can not run this program
+Need python3, also need to install xlrd library to support reading excel.
+##2.Fast?
+In practice, there are more than 50 excel, each excel one or more need to export the sheet page, export 2 times, once the client, a server, after the call automatically reads the code generation tool ([CSharpGeneratorForProton] (https: //github.com/sy-yanghuan/CSharpGeneratorForProton)) took 5-8 seconds. Thanks to xlrd good performance, export speed is not a problem.
+##3.Excel format error, how to solve?
+Error will have a good error output, and contains the corresponding description, as well as the line number, column number, you can quickly locate the location of the error.
+##4.There is no need for auto-read code generation tools
+I mainly use C # development, only the realization of the C # version of the tool, other language users, can be realized, welcomed the realization of the code link for the needs of students to use. Use the "-c" parameter to generate the json file containing the excel format information, each language can be achieved automatically generate the code to read the tool,[The format specification](https://github.com/sy-yanghuan/proton/wiki/scema_en).
