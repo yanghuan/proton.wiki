@@ -1,6 +1,6 @@
 ## Detailed export rule description
 ### 1.Make the Sheet page available for export
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/sheet.png)  
+![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/sheet.png)  
 Identifiers need to meet the C language naming rules, the following mentioned identifier are required.
 ### 2.表头格式
 #### 格式1(常用格式，每一行可认为是一个对象)
