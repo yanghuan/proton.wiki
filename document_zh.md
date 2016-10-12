@@ -42,6 +42,6 @@ Welcome to the proton wiki!
 -------
 - [常见问题](https://github.com/sy-yanghuan/proton/wiki/FAQ_zh)
 - 邮箱：sy.yanghuan@gmail.com
-- QQ：517377531
+- QQ群：517377531
 
 ## *Please Enjoy*
