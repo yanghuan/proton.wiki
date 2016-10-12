@@ -40,6 +40,7 @@
 交流讨论
 -------
 - [常见问题](https://github.com/sy-yanghuan/proton/wiki/FAQ_zh)
+- [Issues](https://github.com/sy-yanghuan/proton/issues)
 - 邮箱：sy.yanghuan@gmail.com
 - QQ群：517377531
 
