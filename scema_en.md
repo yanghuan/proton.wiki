@@ -92,7 +92,7 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
     "Initial acquisition of props"
    ]
   }, 
-  "item": null, 
+  "item": "Global", 
   "exportfile": "out\\GlobalConf.json"
  }, 
  {
@@ -113,9 +113,9 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
 ]
 ```  
 The content is an array, each of which describes the structure of a Sheet of information, which is a json object has four fields, the following specific description.
-- "item" When the header format is [Format 1](https://github.com/sy-yanghuan/proton/wiki/document_en#format-1-common-format-each-row-can-be-considered-an-object),Export the identity for the Sheet page.When the header format is [Format 2](https://github.com/sy-yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format)，is "null"
+- "item" The identity for the Sheet page
 
-- "root" When the header format is Format 1, the suffix information appended to the sheet is derived with the label + 's' + the parameter "-t". When the header format is Format 2, the middle character 's' is not included. This string will also be the name of the generated configuration file
+- "root" When the header format is [Format 1](https://github.com/sy-yanghuan/proton/wiki/document_en#format-1-common-format-each-row-can-be-considered-an-object), the suffix information appended to the sheet is derived with the label + 's' + the parameter "-t". When the header format is [Format 2](https://github.com/sy-yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format), the middle character 's' is not included. This string will also be the name of the generated configuration file
 
 - "exportfile" The path of the exported configuration file
 
