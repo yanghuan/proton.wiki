@@ -24,11 +24,11 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 - double  ,Decimal
 - bool  ,Fill in the value, 0 is false, the rest is true, fill in the string, then, false, no, off is false, true, yes, on is true (case insensitive)
 - []  ,An array type that can be nested with primitive types and structures. For example, the type is "int []", the value can be "[1,2,3,4,5]", the end of the "[]" may not fill in the simplified way "1,2,3,4,5"
-- {}  ,The structure type, which can be nested with an array. Such as "{string Name: int Age}", the value can be "{Zhang :23}", the end of the "{}" may not fill out,
+- {}  ,The structure type, which can be nested with an array. Such as "{string Name: int Age}", the value can be "{Zhang :23}", the end of the "{}" may not fill out
 
 ## 4.Comment (so that some data is not exported)
 - Line comment, the first row of the cell is empty or the first character is "#", that comment out this line, this line of data is not exported
-- Column description, the description of this column, field names, field types are not filled out, this column is not complete, this column will not export
+- Column comment, field names, field types are not filled out, this column is not complete, this column will not export
 - Paragraph comment, starting from a row, three consecutive lines are blank line, the subsequent line skip, are not derived
 
 ## 5.Foreign key association check
