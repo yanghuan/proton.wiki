@@ -31,15 +31,15 @@
 - 列注释，此列的字段名，字段类型中有一个不填写，此列不完整，此列不会导出
 - 段落注释，从某一行开始，连续3行均为空白行，后续行跳过，均不会导出
 
-## 5.外键关联检查
+## 5.合并多个Sheet页
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
+此配置将会把后面的配置项合并至第一个配置项并导出。其中第一个配置项的表头格式需是[格式2](https://github.com/yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)。
+
+## 6.外键关联检查
 经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
 ![](https://github.com/yanghuan/proton/blob/master/raw/zh/check.png)  
 只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
 *此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/yanghuan/CSharpGeneratorForProton)*
-
-## 6.合并多个Sheet页
-![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
-此配置将会把后面的配置项合并至第一个配置项并导出。其中第一个配置项的表头格式需是[格式2](https://github.com/yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)。
 
 ## 实例工程
 https://github.com/yanghuan/proton#实例工程
@@ -49,7 +49,5 @@ https://github.com/yanghuan/proton#实例工程
 - [常见问题](https://github.com/yanghuan/proton/wiki/FAQ_zh)
 - [Issues](https://github.com/yanghuan/proton/issues)
 - 邮箱：sy.yanghuan@gmail.com
-
-
 
 ## *Please Enjoy*
