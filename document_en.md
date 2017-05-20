@@ -37,7 +37,11 @@ Often two tables exist between the association, for example, there is a table in
 Only fields of type int or string are allowed to have foreign key association syntax, which is roughly expressed as "int | string ([sheet]. [Field])"  
 *This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
 
-##Example
+## 6.Merging multiple sheet pages
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
+This configuration will merge the following configuration items into the first configuration item and export it. The first configuration item has a header format of [format 2](https://github.com/yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format).
+
+## Example
 https://github.com/sy-yanghuan/proton#example
 
 Communication
