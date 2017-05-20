@@ -1,19 +1,19 @@
 ## 详细导出规则说明
 ### 1.标记Sheet页为可导出
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/sheet.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/sheet.png)  
 标识符需满足C语言的命名规则，后面提及的标识符均按此要求。  
 ### 2.表头格式
 #### 格式1(常用格式，每一行可认为是一个对象)
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title1.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/title1.png)  
 前4行为表头，描述了导出的格式与信息，下面逐行解释。  
 - 第一行是描述信息
-- 第二行是字段的类型信息，有基本类型（int,string,double,bool）、数组以及结构体，[后面会详细描述](https://github.com/sy-yanghuan/proton/wiki/document_zh#3%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
+- 第二行是字段的类型信息，有基本类型（int,string,double,bool）、数组以及结构体，[后面会详细描述](https://github.com/yanghuan/proton/wiki/document_zh#3%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
 - 第三行是字段名，需满足标识符定义
 - 第四行是导出标记，配合命令行参数“-s”使用,可控制此列是否被导出  
 - 从第5行开始，是数据部分
 
 #### 格式2（配置参数格式）
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/title2.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/title2.png)  
 列数量固定为5，分别是字段名，字段值，字段类型，导出标记，描述信息，表头仅一行，其余为数据部分。  
 此种格式一般用来配置一些全局参数或者多语言文本信息等  
 
@@ -33,17 +33,21 @@
 
 ## 5.外键关联检查
 经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/zh/check.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/check.png)  
 只允许int或者string类型的字段存在外键关联语法，语法大致表述为 int|string([sheet].[field])  
-*此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
+*此功能在项目中实际使用较少，在自动生成的配置读取代码的框架中可通过继承的方式在派生类中进行检查、关联、重组织表结构等，具体可参考[CSharpGeneratorForProton](https://github.com/yanghuan/CSharpGeneratorForProton)*
+
+## 6.合并多个Sheet页
+![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
+将会把后面的配置项合并至第一个配置项并导出。其中第一个配置项的表头格式需是[格式2](https://github.com/yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)。
 
 ## 实例工程
-https://github.com/sy-yanghuan/proton#实例工程
+https://github.com/yanghuan/proton#实例工程
 
 交流讨论
 -------
-- [常见问题](https://github.com/sy-yanghuan/proton/wiki/FAQ_zh)
-- [Issues](https://github.com/sy-yanghuan/proton/issues)
+- [常见问题](https://github.com/yanghuan/proton/wiki/FAQ_zh)
+- [Issues](https://github.com/yanghuan/proton/issues)
 - 邮箱：sy.yanghuan@gmail.com
 
 
