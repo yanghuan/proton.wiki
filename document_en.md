@@ -39,7 +39,7 @@ This configuration will merge the following configuration items into the first c
 Often two tables exist between the association, for example, there is a table in the field "IdOfB", the value of this field from the B table, the primary key "Id"
 ![](https://github.com/yanghuan/proton/blob/master/raw/en/check.png)  
 Only fields of type int or string are allowed to have foreign key association syntax, which is roughly expressed as "int | string ([sheet]. [Field])"  
-*This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
+*This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/yanghuan/CSharpGeneratorForProton)*
 
 ## Example
 https://github.com/yanghuan/proton#example
