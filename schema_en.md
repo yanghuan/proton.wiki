@@ -3,7 +3,7 @@ Use the "-c" parameter to generate a file that contains Excel format information
 ```cmd
  python proton.py -p "sample.xlsx sample2.xlsx" -f out -e json -c Schema.json -t Conf
 ```
-Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xlsx and sample2.xlsx, will be Schema.json file, as follows
+Export https://github.com/yanghuan/proton/tree/master/raw/en inside sample.xlsx and sample2.xlsx, will be Schema.json file, as follows
 ```json
 [
  {
@@ -115,10 +115,10 @@ Export https://github.com/sy-yanghuan/proton/tree/master/raw/en inside sample.xl
 The content is an array, each of which describes the structure of a Sheet of information, which is a json object has four fields, the following specific description.
 - "item" The identity for the Sheet page
 
-- "root" When the header format is [Format 1](https://github.com/sy-yanghuan/proton/wiki/document_en#format-1-common-format-each-row-can-be-considered-an-object), the suffix information appended to the sheet is derived with the label + 's' + the parameter "-t". When the header format is [Format 2](https://github.com/sy-yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format), the middle character 's' is not included. This string will also be the name of the generated configuration file
+- "root" When the header format is [Format 1](https://github.com/yanghuan/proton/wiki/document_en#format-1-common-format-each-row-can-be-considered-an-object), the suffix information appended to the sheet is derived with the label + 's' + the parameter "-t". When the header format is [Format 2](https://github.com/yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format), the middle character 's' is not included. This string will also be the name of the generated configuration file
 
 - "exportfile" The path of the exported configuration file
 
 - "schema" Format information, json object, each field corresponds to Excel in a field of the export information. Field name with the field name in Excel, the field value is an array, the first item of the array is the type description, the second item is the field text description information, generally used to generate comments
 
-Read and analyze this json file, you can complete the code generation tool development, specific coding can refer to [CSharpGeneratorForProton] (https://github.com/sy-yanghuan/CSharpGeneratorForProton).
+Read and analyze this json file, you can complete the code generation tool development, specific coding can refer to [CSharpGeneratorForProton] (https://github.com/yanghuan/CSharpGeneratorForProton).
