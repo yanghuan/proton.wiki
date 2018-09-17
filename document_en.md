@@ -1,10 +1,10 @@
 ## Detailed export rule description
 ### 1.Make the Sheet page available for export
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/sheet.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/en/sheet.png)  
 Identifiers need to meet the C language naming rules, the following mentioned identifier are required.
 ### 2.Table Header Rules
 #### Format 1 (common format, each row can be considered an object)
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/title1.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/en/title1.png)  
 The first 4 behavior headers, which describe the format and information of the export, are explained below. 
 - The first line is descriptive information
 - The second line is the type of the field information, there are basic types (int, string, double, bool), an array and the structure, [will be described in detail later]().
@@ -13,7 +13,7 @@ The first 4 behavior headers, which describe the format and information of the e
 - Starting at line 5, is the data section
 
 #### Format 2 (configuration parameter format)
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/title2.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/en/title2.png)  
 Column number is fixed to 5, respectively, the field name, field value, field type, export tags, description information, header only one row, the rest for the data part.
 This format is generally used to configure some global parameters or multi-language text information
 
@@ -37,17 +37,17 @@ This configuration will merge the following configuration items into the first c
 
 ## 6.Foreign key association check
 Often two tables exist between the association, for example, there is a table in the field "IdOfB", the value of this field from the B table, the primary key "Id"
-![](https://github.com/sy-yanghuan/proton/blob/master/raw/en/check.png)  
+![](https://github.com/yanghuan/proton/blob/master/raw/en/check.png)  
 Only fields of type int or string are allowed to have foreign key association syntax, which is roughly expressed as "int | string ([sheet]. [Field])"  
 *This feature is actually less used in projects and can be checked, correlated, and reorganized in a derived class in the framework of automatically generated configuration read code.referenced [CSharpGeneratorForProton](https://github.com/sy-yanghuan/CSharpGeneratorForProton)*
 
 ## Example
-https://github.com/sy-yanghuan/proton#example
+https://github.com/yanghuan/proton#example
 
 Communication
 -------
-- [FAQ](https://github.com/sy-yanghuan/proton/wiki/FAQ_en)
-- [Issues](https://github.com/sy-yanghuan/proton/issues)
+- [FAQ](https://github.com/yanghuan/proton/wiki/FAQ_en)
+- [Issues](https://github.com/yanghuan/proton/issues)
 - Email：sy.yanghuan@gmail.com
 
 ## *Please Enjoy*
