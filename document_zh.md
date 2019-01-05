@@ -49,5 +49,6 @@ https://github.com/yanghuan/proton#实例工程
 - [常见问题](https://github.com/yanghuan/proton/wiki/FAQ_zh)
 - [Issues](https://github.com/yanghuan/proton/issues)
 - 邮箱：sy.yanghuan@gmail.com
+- QQ群：715350749
 
 ## *Please Enjoy*
