@@ -33,7 +33,7 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 
 ## 5.Merging multiple sheet pages
 ![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
-This configuration will merge the following configuration items into the first configuration item and export it. The first configuration item has a header format of [format 2](https://github.com/yanghuan/proton/wiki/document_en#format-2-configuration-parameter-format).
+This configuration will merge the following configuration items into the first configuration item and export it.
 
 ## 6.Foreign key association check
 Often two tables exist between the association, for example, there is a table in the field "IdOfB", the value of this field from the B table, the primary key "Id"
