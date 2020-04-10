@@ -33,7 +33,7 @@
 
 ## 5.合并多个Sheet页
 ![](https://github.com/yanghuan/proton/blob/master/raw/zh/combine.png)  
-此配置将会把后面的配置项合并至第一个配置项并导出。其中第一个配置项的表头格式需是[格式2](https://github.com/yanghuan/proton/wiki/document_zh#%E6%A0%BC%E5%BC%8F2%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E6%A0%BC%E5%BC%8F)。
+此配置将会把后面的配置项合并至第一个配置项并导出。
 
 ## 6.外键关联检查
 经常2张表之间存在关联，例如表A中存在字段“IdOfB”,此字段的值来自B表中的主键“Id”
