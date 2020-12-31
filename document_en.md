@@ -26,6 +26,9 @@ Contains the basic types (int, string, double, bool), arrays and structures, wit
 - []  ,An array type that can be nested with primitive types and structures. For example, the type is "int []", the value can be "[1,2,3,4,5]", the end of the "[]" may not fill in the simplified way "1,2,3,4,5"
 - {}  ,The structure type, which can be nested with an array. Such as "{string Name: int Age}", the value can be "{Zhang :23}", the end of the "{}" may not fill out
 
+*,:as separators for arrays and structures, and if there is a conflict with a string, the string ,: needs to be escaped into \\, \\:*
+
+
 ## 4.Comment (so that some data is not exported)
 - Line comment, the first row of the cell is empty or the first character is "#", that comment out this line, this line of data is not exported
 - Column comment, field names, field types are not filled out, this column is not complete, this column will not export
