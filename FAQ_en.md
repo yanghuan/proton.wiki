@@ -1,5 +1,5 @@
 ## 1.Can not run this program
-Need python3, also need to install xlrd library to support reading excel.
+Need python3, also need to install sxl library to support reading excel.
 ## 2.Fast?
 In practice, there are more than 50 excel, each excel one or more need to export the sheet page, export 2 times, once the client, a server, after the call automatically reads the code generation tool ([CSharpGeneratorForProton](https://github.com/yanghuan/CSharpGeneratorForProton)) took 5-8 seconds. Thanks to sxl good performance, export speed is not a problem.
 ## 3.Excel format error, how to solve?
